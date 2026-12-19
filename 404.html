@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="id" data-lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Halaman tidak ditemukan — Awai Consulting</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261219">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('awai-theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        d.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="not-found-page">
+  <main class="not-found">
+    <a class="brand" href="/" aria-label="Awai Consulting">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" fill="none">
+          <rect width="40" height="40" rx="12" fill="url(#brandGrad404)"/>
+          <path d="M11 29 20 11l9 18" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M14.5 23.5h11" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="brandGrad404" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+              <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#14b8a6"/>
+            </linearGradient>
+          </defs>
+        </svg>
+      </span>
+      <span class="brand-text">Awai<span>Consulting</span></span>
+    </a>
+
+    <p class="not-found-code" aria-hidden="true">404</p>
+    <h1 data-i18n="notFound.title">Halaman tidak ditemukan.</h1>
+    <p data-i18n="notFound.lead">Tautan yang Anda buka mungkin sudah dipindahkan atau tidak pernah ada.</p>
+    <div class="not-found-actions">
+      <a class="btn btn-primary" href="/" data-i18n="notFound.home">Kembali ke Beranda</a>
+      <a class="btn btn-ghost" href="/#portofolio" data-i18n="notFound.portfolio">Lihat Portofolio</a>
+    </div>
+  </main>
+
+  <script src="/assets/js/i18n.js?v=20261219" defer></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      if (document.documentElement.getAttribute('data-lang') === 'en') {
+        document.title = 'Page not found — Awai Consulting';
+      }
+    });
+  </script>
+</body>
+</html>
