@@ -742,6 +742,13 @@
               <label for="cf-message" data-i18n="form.message">Ceritakan kebutuhan Anda</label>
               <textarea class="input" id="cf-message" name="message" placeholder="Contoh: Saya butuh sistem kasir dan laporan keuangan untuk toko saya." required data-i18n-placeholder="form.messagePlaceholder"></textarea>
             </div>
+            <div class="field">
+              <label for="cf-captcha" data-i18n="form.captcha">Verifikasi</label>
+              <div class="captcha-row">
+                <span class="captcha-question" id="captchaQuestion" aria-live="polite">…</span>
+                <input class="input" id="cf-captcha" name="captcha" type="number" inputmode="numeric" autocomplete="off" placeholder="Jawaban" required data-i18n-placeholder="form.captchaPlaceholder">
+              </div>
+            </div>
             <button class="btn btn-primary btn-block" type="submit">
               <span data-i18n="form.submit">Kirim Pesan</span> <svg aria-hidden="true"><use href="#icon-arrow"/></svg>
             </button>

@@ -6,6 +6,8 @@
 
 declare(strict_types=1);
 
+session_start();
+
 /* ---------------------------------------------------------------- Konfigurasi */
 $RECIPIENT  = 'firdauskoder@gmail.com';
 $FROM_EMAIL = 'kontak@awaiconsulting.id'; // sebaiknya alamat di domain yang kamu miliki
@@ -59,6 +61,16 @@ if ($service === '' || text_length($service) > 100) {
 }
 if ($message === '' || text_length($message) > 5000) {
     $errors[] = 'Pesan wajib diisi (maks. 5000 karakter).';
+}
+
+// Captcha: jawaban disimpan di session oleh captcha.php (berlaku 10 menit).
+$captchaAnswer = $_SESSION['captcha'] ?? null;
+unset($_SESSION['captcha']);
+$captchaInput = post('captcha');
+if (!$captchaAnswer || (time() - (int) $captchaAnswer['time']) > 600) {
+    $errors[] = 'Verifikasi kedaluwarsa. Muat ulang halaman lalu coba lagi.';
+} elseif (!is_numeric($captchaInput) || (int) $captchaInput !== (int) $captchaAnswer['answer']) {
+    $errors[] = 'Jawaban verifikasi salah.';
 }
 
 // Cegah header injection.

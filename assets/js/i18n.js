@@ -221,6 +221,8 @@
     'form.opt7': 'Other',
     'form.message': 'Tell us what you need',
     'form.messagePlaceholder': 'Example: I need a point-of-sale system and financial reports for my shop.',
+    'form.captcha': 'Verification',
+    'form.captchaPlaceholder': 'Answer',
     'form.submit': 'Send Message',
     'form.note': 'We will reply using the contact details you provide.',
     'form.noteSuccess': 'Thank you! Your message has been received.',

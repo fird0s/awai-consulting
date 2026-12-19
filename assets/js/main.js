@@ -670,6 +670,21 @@
   var form = $('#contactForm');
   var note = $('#formNote');
   if (form) {
+    var captchaQuestion = $('#captchaQuestion');
+
+    function loadCaptcha() {
+      if (!captchaQuestion) return;
+      fetch('captcha.php', { headers: { 'X-Requested-With': 'XMLHttpRequest' }, cache: 'no-store' })
+        .then(function (res) { return res.json(); })
+        .then(function (data) {
+          if (data && data.question) captchaQuestion.textContent = data.question;
+        })
+        .catch(function () {
+          captchaQuestion.textContent = '?';
+        });
+    }
+    loadCaptcha();
+
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       if (!form.checkValidity()) {
@@ -704,6 +719,7 @@
           }
           if (result.ok) form.reset();
           if (submitBtn) submitBtn.disabled = false;
+          loadCaptcha();
         })
         .catch(function () {
           if (note) {
@@ -711,6 +727,7 @@
             note.classList.remove('is-success');
           }
           if (submitBtn) submitBtn.disabled = false;
+          loadCaptcha();
         });
     });
   }
