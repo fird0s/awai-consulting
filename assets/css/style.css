@@ -248,6 +248,27 @@ body.nav-open .site-header {
 }
 .nav a:hover { color: var(--ink); background: var(--surface-2); }
 .nav a.is-active { color: var(--brand); background: var(--brand-soft); }
+.nav-item { position: relative; }
+.nav-submenu {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  z-index: 60;
+  display: none;
+  min-width: 210px;
+  padding: 0.45rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: 0 24px 50px -30px rgba(2, 32, 54, 0.5);
+}
+.nav-submenu::before { content: ""; position: absolute; top: -10px; right: 0; left: 0; height: 10px; }
+.nav-submenu a { display: block; padding: 0.5rem 0.7rem; border-radius: 9px; font-size: 0.86rem; }
+.nav-submenu a:hover { background: var(--surface-2); }
+@media (hover: hover) {
+  .nav-item:hover .nav-submenu,
+  .nav-item:focus-within .nav-submenu { display: block; }
+}
 
 .header-actions { display: flex; align-items: center; gap: 0.5rem; flex: none; }
 
@@ -799,7 +820,7 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
 .project-open:hover svg { transform: translateX(3px); }
 
 /* 9b) Case studies --------------------------------------------------------- */
-.case-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+.case-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.25rem; }
 .case-card {
   display: flex;
   flex-direction: column;
@@ -841,28 +862,41 @@ section[id] { scroll-margin-top: calc(var(--header-h) + 16px); }
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
-.case-doc {
-  display: grid;
-  gap: 0.5rem;
-  width: min(280px, 72%);
-  padding: 1rem 1.1rem 1.2rem;
-  border: 1px solid var(--line);
-  border-radius: 10px 10px 0 0;
-  background: var(--surface);
-  box-shadow: 0 24px 40px -26px rgba(2, 32, 54, 0.45);
-  transform: rotate(-2deg);
-  transition: transform 0.45s cubic-bezier(0.22, 0.61, 0.36, 1);
+.case-shot {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  transition: transform 0.5s cubic-bezier(0.22, 0.61, 0.36, 1);
 }
-.case-card:hover .case-doc { transform: rotate(0deg) translateY(-2px); }
-.case-doc span { height: 7px; border-radius: 4px; background: color-mix(in srgb, var(--muted) 18%, transparent); }
-.case-doc span:first-child { width: 62%; height: 11px; margin-bottom: 0.35rem; background: linear-gradient(90deg, var(--brand), var(--brand-2)); }
-.case-doc span:nth-child(3), .case-doc span:nth-child(5) { width: 92%; }
-.case-doc span.short { width: 46%; }
+.case-visual::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(4, 10, 20, 0.45), rgba(4, 10, 20, 0.75));
+  pointer-events: none;
+}
+.case-card:hover .case-shot { transform: scale(1.03); }
+.case-index, .case-badge { z-index: 2; }
 .case-body { display: flex; flex: 1; flex-direction: column; gap: 0.45rem; padding: 1.25rem 1.35rem 1.4rem; }
 .case-kicker { color: var(--brand); font-size: 0.66rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
 .case-body h3 { font-size: 1.15rem; letter-spacing: -0.01em; }
 .case-body p:not(.case-kicker) { color: var(--muted); font-size: 0.9rem; line-height: 1.6; }
 .case-body .btn { align-self: flex-start; margin-top: 0.75rem; }
+.case-web-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  align-self: flex-start;
+  margin-top: 0.6rem;
+  color: var(--brand);
+  font-size: 0.83rem;
+  font-weight: 700;
+}
+.case-web-link svg { width: 14px; height: 14px; }
+.case-web-link:hover { text-decoration: underline; }
 
 .case-dialog {
   width: min(1000px, calc(100% - 2rem));
@@ -1308,6 +1342,19 @@ html.js [data-reveal].is-visible { opacity: 1; transform: none; }
   }
   .nav.is-open { opacity: 1; visibility: visible; transform: none; }
   .nav a { padding: 0.85rem 1rem; font-size: 1rem; }
+  .nav-submenu {
+    position: static;
+    display: block;
+    min-width: 0;
+    margin: 0 0 0.25rem 0.75rem;
+    padding: 0 0 0 0.75rem;
+    border: 0;
+    border-left: 1px solid var(--line);
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  .nav-submenu a { padding: 0.55rem 0.75rem; font-size: 0.95rem; }
   .nav-toggle { display: grid; }
 }
 

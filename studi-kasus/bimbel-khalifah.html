@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Studi Kasus Bimbel Khalifah - Awai Consulting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="case.css">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('awai-theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        d.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="case-site">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="brandGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#14b8a6"/>
+      </linearGradient>
+    </defs>
+    <symbol id="mark" viewBox="0 0 40 40">
+      <rect width="40" height="40" rx="12" fill="url(#brandGrad)"/>
+      <path d="M11 29 20 11l9 18" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M14.5 23.5h11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></g></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></g></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></g></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></g></symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.4 3.8 5.4 3.8 9S14.5 18.6 12 21c-2.5-2.4-3.8-5.4-3.8-9S9.5 5.4 12 3Z"/></g></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html#beranda" aria-label="Awai Consulting">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <rect width="40" height="40" rx="12" fill="url(#brandGradHeader)"/>
+            <path d="M11 29 20 11l9 18" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14.5 23.5h11" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="brandGradHeader" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#14b8a6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Awai<span>Consulting</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="../index.html#layanan" data-i18n="nav.services">Layanan</a>
+        <a href="../index.html#proses" data-i18n="nav.process">Proses</a>
+        <a href="../index.html#portofolio" data-i18n="nav.portfolio">Portofolio</a>
+        <div class="nav-item">
+          <a href="../index.html#studi-kasus" data-i18n="nav.caseStudies">Studi Kasus</a>
+          <ul class="nav-submenu">
+            <li><a href="pondopos.html">Pondo POS</a></li>
+            <li><a href="bimbel-khalifah.html">Bimbel Khalifah</a></li>
+            <li><a href="forum-bangun-aceh.html">Forum Bangun Aceh</a></li>
+          </ul>
+        </div>
+        <a href="../index.html#tim" data-i18n="nav.team">Tim</a>
+        <a href="../index.html#testimoni" data-i18n="nav.testimonials">Testimoni</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../index.html#kontak" data-i18n="nav.contact">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch">
+          <svg aria-hidden="true"><use href="#icon-globe"/></svg>
+          <select id="langSelect" aria-label="Pilih bahasa" data-i18n-aria-label="lang.label">
+            <option value="id">ID</option>
+            <option value="en">EN</option>
+          </select>
+        </div>
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema terang/gelap">
+          <svg class="icon-moon" aria-hidden="true"><use href="#icon-moon"/></svg>
+          <svg class="icon-sun" aria-hidden="true"><use href="#icon-sun"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm header-cta" href="../index.html#kontak">
+          <span data-i18n="header.cta">Hubungi Kami</span>
+          <svg aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </a>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Buka menu navigasi">
+          <svg class="icon-menu" aria-hidden="true"><use href="#icon-menu"/></svg>
+          <svg class="icon-close" aria-hidden="true"><use href="#icon-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="case-document">
+
+  <!-- 01 - COVER -->
+  <section class="page cover">
+    <div class="cover-bg"></div>
+    <div class="cover-shot" aria-hidden="true"><img src="img/bimbel-statistik.png" alt=""></div>
+    <div class="cover-inner">
+      <header class="cover-top">
+        <svg viewBox="0 0 40 40" width="30" height="30"><use href="#mark"/></svg>
+        <span class="cover-tag">Studi Kasus</span>
+      </header>
+      <div class="cover-main">
+        <span class="eyebrow">Digital System</span>
+        <h1>Digital Sistem <em>Bimbel Khalifah</em></h1>
+        <p class="cover-client">Bimbel Khalifah adalah lembaga bimbingan belajar yang berpusat di Banda Aceh, fokus pada persiapan akademik siswa SD, SMP, SMA, dan Kuliah.</p>
+        <div class="cover-meta">
+          <div><span>Klien</span><strong>Bimbel Khalifah</strong></div>
+          <div><span>Layanan</span><strong>Web Development</strong></div>
+          <div><span>Lokasi</span><strong>Banda Aceh</strong></div>
+        </div>
+      </div>
+      <footer class="cover-foot">
+        <span>www.awaiconsulting.id</span>
+        <span>2026</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 02 - LATAR BELAKANG -->
+  <section class="page page--compact">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">01 · Latar Belakang</span>
+    </header>
+    <div class="page-title">
+      <span class="eyebrow">Ringkasan Proyek</span>
+      <h2>Dari pencatatan manual ke sistem yang terpusat.</h2>
+      <p>Bimbel Khalifah berkembang pesat, tetapi administrasinya masih bergantung pada pencatatan manual. Awai Consulting merancang sistem digital terintegrasi untuk menjawabnya.</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <span class="card-num">01</span>
+        <h3>Latar Belakang Masalah</h3>
+        <p>Seiring dengan perkembangan bisnis, Bimbel Khalifah mulai menghadapi tantangan dalam mengelola data siswa secara efektif. Proses pendaftaran siswa baru masih dilakukan secara manual menggunakan pencatatan di buku, yang menyebabkan data tersebar dan tidak terorganisir dengan baik. Metode manual ini menimbulkan berbagai kendala, terutama dalam hal pelacakan dan pembaruan data ketika terjadi perubahan informasi siswa. Selain itu, proses pencarian data menjadi lebih lambat dan berisiko tinggi terhadap kesalahan pencatatan maupun kehilangan data. Kondisi ini membuat pengelolaan administrasi menjadi kurang efisien dan menghambat operasional bisnis secara keseluruhan.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">02</span>
+        <h3>Tantangan</h3>
+        <p>Dalam proses operasional sehari-hari, Bimbel Khalifah menghadapi beberapa tantangan utama yang berdampak pada efisiensi dan kualitas layanan. Pengelolaan data secara manual menyebabkan keterbatasan dalam memantau perkembangan siswa serta menyulitkan dalam melakukan pembaruan data secara cepat dan akurat. Selain itu, keterbatasan sistem juga berdampak pada proses administrasi yang memakan waktu lebih lama, sehingga mengurangi fokus pada peningkatan kualitas layanan pendidikan. Kurangnya integrasi data juga membuat proses pengambilan keputusan menjadi kurang optimal karena informasi yang tersedia tidak real-time dan sulit dianalisis.</p>
+      </article>
+      <article class="card card-soft">
+        <span class="card-num">03</span>
+        <h3>Solusi dari Awai Consulting</h3>
+        <p>Untuk menjawab tantangan tersebut, Awai Consulting merancang dan mengembangkan sistem digital yang terintegrasi untuk mendukung pengelolaan data dan operasional Bimbel Khalifah. Solusi yang diberikan difokuskan pada peningkatan efisiensi, akurasi data, serta kemudahan akses informasi. Sistem yang dikembangkan memungkinkan proses pendaftaran siswa dilakukan secara digital, penyimpanan data yang terpusat, serta kemudahan dalam melakukan pembaruan dan pelacakan informasi. Antarmukanya dirancang sederhana agar cepat diadopsi tim operasional.</p>
+      </article>
+      <article class="card card-soft">
+        <span class="card-num">04</span>
+        <h3>Hasil yang Dicapai</h3>
+        <p>Setelah implementasi sistem, Bimbel Khalifah merasakan peningkatan signifikan dalam pengelolaan operasional mereka. Proses administrasi menjadi lebih cepat, data siswa lebih terstruktur, dan risiko kesalahan pencatatan dapat diminimalisir. Kemudahan dalam mengakses dan memperbarui data memungkinkan tim bekerja lebih efisien serta memberikan layanan yang lebih baik kepada siswa. Secara keseluruhan, solusi yang diterapkan berhasil mendukung transformasi digital Bimbel Khalifah dan meningkatkan kinerja operasional bisnis.</p>
+      </article>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Bimbel Khalifah</span><span>02 / 09</span></footer>
+  </section>
+
+  <!-- 03 - PENDAFTARAN -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Fitur 01</span>
+    </header>
+    <div class="feature-head">
+      <span class="eyebrow">Modul</span>
+      <h2>Pendaftaran</h2>
+      <p class="lead">Pada halaman pendaftaran, siswa diminta mengisi data profil seperti nomor HP siswa dan orang tua yang terintegrasi langsung ke dalam sistem. Data ini tidak hanya berfungsi sebagai informasi kontak, tetapi juga dimanfaatkan sebagai aset bisnis untuk aktivitas komunikasi dan promosi melalui WhatsApp dan kanal digital lainnya secara lebih terarah.</p>
+    </div>
+    <figure class="shot">
+      <div class="shot-bar"><i></i><i></i><i></i><span>Formulir pendaftaran siswa</span></div>
+      <img src="img/bimbel-pendaftaran.png" alt="Halaman pendaftaran Bimbel Khalifah">
+    </figure>
+    <div class="feature-body">
+      <p>Selain itu, field “Asal Informasi” dirancang untuk mengumpulkan data sumber akuisisi siswa, sehingga Bimbel Khalifah dapat menganalisis efektivitas setiap channel pemasaran. Dengan data ini, manajemen dapat mengambil keputusan berbasis data untuk mengoptimalkan strategi promosi dan meningkatkan jumlah pendaftaran secara lebih terukur.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Bimbel Khalifah</span><span>03 / 09</span></footer>
+  </section>
+
+  <!-- 04 - DATA PENDAFTARAN -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Fitur 02</span>
+    </header>
+    <div class="feature-head">
+      <span class="eyebrow">Modul</span>
+      <h2>Data Pendaftaran</h2>
+      <p class="lead">Data pendaftaran kini terkelola dalam sistem yang terstruktur dan terpusat, sehingga operator dapat memantau seluruh informasi siswa dengan cepat dan akurat. Informasi seperti total biaya dan sisa pembayaran ditampilkan secara otomatis, membantu meminimalkan kesalahan dan mempercepat proses administrasi.</p>
+    </div>
+    <figure class="shot">
+      <div class="shot-bar"><i></i><i></i><i></i><span>Tabel data pendaftaran</span></div>
+      <img src="img/bimbel-data-pendaftaran.png" alt="Tabel data pendaftaran Bimbel Khalifah">
+    </figure>
+    <div class="feature-body">
+      <p>Dengan sistem ini, pencarian dan akses data siswa dapat dilakukan dalam hitungan detik. Dibandingkan metode sebelumnya yang menggunakan pencatatan manual di buku, sistem baru ini secara signifikan menghemat waktu operasional, meningkatkan produktivitas tim, serta memastikan data selalu tersedia secara real-time.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Bimbel Khalifah</span><span>04 / 09</span></footer>
+  </section>
+
+  <!-- 05 - DETAIL PENDAFTARAN -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Fitur 03</span>
+    </header>
+    <div class="feature-head">
+      <span class="eyebrow">Modul</span>
+      <h2>Detail Pendaftaran</h2>
+      <p class="lead">Pada halaman Detail Pendaftaran, operator dapat mengakses informasi lengkap setiap siswa secara terpusat dalam satu sistem. Operator juga dapat menambahkan catatan atau keterangan khusus terkait siswa, sehingga seluruh informasi penting terdokumentasi dengan rapi dan mudah ditelusuri.</p>
+    </div>
+    <figure class="shot">
+      <div class="shot-bar"><i></i><i></i><i></i><span>Detail siswa &amp; pembayaran</span></div>
+      <img src="img/bimbel-detail-pendaftaran.png" alt="Halaman detail pendaftaran Bimbel Khalifah">
+    </figure>
+    <div class="feature-body">
+      <p>Sistem ini juga memungkinkan pencatatan pembayaran dilakukan secara digital, lengkap dengan pembuatan bukti pembayaran (receipt) secara otomatis. Hal ini tidak hanya mempercepat proses administrasi, tetapi juga meningkatkan akurasi dan transparansi dalam pengelolaan keuangan.</p>
+      <p>Selain itu, operator dapat dengan mudah memantau jadwal jatuh tempo angsuran pembayaran siswa. Informasi ini sangat berguna untuk melakukan pengingat pembayaran secara tepat waktu, menjaga arus kas tetap lancar, serta meminimalkan risiko keterlambatan pembayaran.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Bimbel Khalifah</span><span>05 / 09</span></footer>
+  </section>
+
+  <!-- 06 - LAPORAN -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Fitur 04</span>
+    </header>
+    <div class="feature-head">
+      <span class="eyebrow">Modul</span>
+      <h2>Laporan</h2>
+      <p class="lead">Pada sistem ini, tersedia berbagai laporan yang membantu manajemen dalam memantau dan menganalisis kinerja bisnis. Salah satu fitur unggulan adalah Laporan Forecast, yang digunakan untuk memproyeksikan rata-rata pendapatan yang akan diperoleh perusahaan berdasarkan data siswa yang terdaftar.</p>
+    </div>
+    <figure class="shot">
+      <div class="shot-bar"><i></i><i></i><i></i><span>Laporan &amp; forecast pendapatan</span></div>
+      <img src="img/bimbel-laporan.png" alt="Halaman laporan Bimbel Khalifah">
+    </figure>
+    <div class="feature-body">
+      <p>Laporan ini memberikan gambaran yang lebih jelas mengenai potensi pemasukan di masa mendatang, sehingga manajemen dapat merencanakan strategi bisnis dengan lebih tepat. Dengan adanya data proyeksi yang terukur, perusahaan dapat mengalokasikan sumber daya secara lebih efisien dan mengantisipasi kebutuhan operasional ke depan.</p>
+      <p>Keuntungan utama dari laporan forecast ini adalah membantu pengambilan keputusan yang lebih akurat dan berbasis data. Laporan ini juga berperan penting dalam menjaga stabilitas arus kas (cash flow), mengidentifikasi peluang pertumbuhan, serta meminimalkan risiko ketidakpastian dalam perencanaan bisnis.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Bimbel Khalifah</span><span>06 / 09</span></footer>
+  </section>
+
+  <!-- 07 - LAPORAN PIUTANG -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Fitur 05</span>
+    </header>
+    <div class="feature-head">
+      <span class="eyebrow">Modul</span>
+      <h2>Laporan Piutang</h2>
+      <p class="lead">Laporan Piutang memberikan gambaran menyeluruh mengenai siswa yang memiliki tunggakan pembayaran, lengkap dengan nama siswa, nomor HP siswa dan orang tua, jenis tunggakan, total tunggakan, serta tanggal jatuh tempo. Seluruh data tersaji terstruktur dalam satu sistem sehingga memudahkan monitoring dan pengelolaan piutang.</p>
+    </div>
+    <figure class="shot">
+      <div class="shot-bar"><i></i><i></i><i></i><span>Monitoring tunggakan siswa</span></div>
+      <img src="img/bimbel-piutang.png" alt="Laporan piutang Bimbel Khalifah">
+    </figure>
+    <div class="feature-body">
+      <p>Dengan informasi kontak yang terintegrasi, tim dapat cepat melakukan follow-up atau pengingat pembayaran melalui WhatsApp maupun media komunikasi lainnya. Informasi jatuh tempo juga memungkinkan tim memprioritaskan penagihan berdasarkan urgensi, sehingga arus kas tetap sehat dan kontrol keuangan bisnis lebih baik.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Bimbel Khalifah</span><span>07 / 09</span></footer>
+  </section>
+
+  <!-- 08 - DATA STATISTIK -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Fitur 06</span>
+    </header>
+    <div class="feature-head">
+      <span class="eyebrow">Modul</span>
+      <h2>Data Statistik</h2>
+      <p class="lead">Halaman ini menyajikan data statistik yang memberi gambaran menyeluruh mengenai performa bisnis Bimbel Khalifah: total pendaftar per program, persentase metode pembayaran (tunai dan cicilan), jumlah pendaftar per bulan, hingga distribusi pendaftar di setiap cabang.</p>
+    </div>
+    <figure class="shot">
+      <div class="shot-bar"><i></i><i></i><i></i><span>Dashboard statistik</span></div>
+      <img src="img/bimbel-statistik.png" alt="Dashboard statistik Bimbel Khalifah">
+    </figure>
+    <div class="feature-body">
+      <p>Dengan dashboard ini, manajemen dapat cepat mengidentifikasi tren pertumbuhan, program yang paling diminati, serta performa tiap cabang. Analisis metode pembayaran juga membantu memahami perilaku pelanggan dan merancang strategi penjualan yang lebih efektif.</p>
+      <p>Secara keseluruhan, halaman ini berperan penting sebagai alat pengambilan keputusan berbasis data, yang memungkinkan bisnis bergerak lebih cepat, tepat, dan terukur dalam mengembangkan strategi pertumbuhan.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Bimbel Khalifah</span><span>08 / 09</span></footer>
+  </section>
+
+  <!-- 09 - PENUTUP -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Penutup</span>
+    </header>
+    <div class="closing-body">
+      <span class="eyebrow">Dampak</span>
+      <h2>Membangun fondasi digital untuk pertumbuhan.</h2>
+      <p>Melalui studi kasus ini, calon klien dapat melihat secara nyata bagaimana solusi yang dikembangkan Awai Consulting mampu memberikan dampak signifikan dalam meningkatkan efisiensi dan efektivitas operasional bisnis. Sistem yang terintegrasi tidak hanya mempermudah pengelolaan data, tetapi juga membantu bisnis bekerja lebih cepat, akurat, dan terstruktur.</p>
+      <p>Awai Consulting mengimplementasikan proses kerja yang komprehensif, mulai dari perumusan ide dan konsep, perancangan antarmuka (wireframing), pengembangan sistem, hingga dukungan teknis berkelanjutan. Setiap tahapan dirancang untuk memastikan solusi yang dihasilkan sesuai dengan kebutuhan bisnis dan dapat diimplementasikan secara optimal.</p>
+      <blockquote class="quote">
+        “Sejak menggunakan sistem yang dikembangkan oleh Awai Consulting, operasional Bimbel Khalifah menjadi jauh lebih efisien dan terkontrol. Seluruh proses mulai dari pendaftaran, pembayaran, hingga pelaporan kini terintegrasi dalam satu sistem yang mudah digunakan. Kami sangat terbantu dalam memantau kondisi bisnis secara real-time, sehingga dapat mengambil keputusan dengan lebih cepat dan tepat.”
+        <footer>Yulia Fitri · Direktur Bimbel Khalifah</footer>
+      </blockquote>
+    </div>
+    <div class="cta">
+      <h3>Mari diskusikan kebutuhan bisnis Anda.</h3>
+      <p>Kunjungi <strong>www.awaiconsulting.id</strong> atau hubungi kami lewat formulir kontak di website untuk informasi lebih lanjut.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Bimbel Khalifah</span><span>09 / 09</span></footer>
+  </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html#beranda" aria-label="Awai Consulting">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <rect width="40" height="40" rx="12" fill="url(#brandGradFooter)"/>
+                <path d="M11 29 20 11l9 18" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M14.5 23.5h11" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="brandGradFooter" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#14b8a6"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand-text">Awai<span>Consulting</span></span>
+          </a>
+          <p class="footer-blurb" data-i18n="footer.blurb">Konsultan teknologi yang membantu bisnis dan organisasi bertumbuh melalui solusi digital yang terukur.</p>
+        </div>
+        <nav class="footer-col" aria-label="Navigasi footer">
+          <h3 data-i18n="footer.nav">Navigasi</h3>
+          <ul>
+            <li><a href="../index.html#layanan" data-i18n="nav.services">Layanan</a></li>
+            <li><a href="../index.html#proses" data-i18n="nav.process">Proses</a></li>
+            <li><a href="../index.html#portofolio" data-i18n="nav.portfolio">Portofolio</a></li>
+            <li><a href="../index.html#tim" data-i18n="nav.team">Tim</a></li>
+            <li><a href="../index.html#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <h3 data-i18n="footer.servicesTitle">Layanan</h3>
+          <ul>
+            <li><a href="../index.html#layanan" data-i18n="footer.s1">Strategi &amp; Konsultasi</a></li>
+            <li><a href="../index.html#layanan" data-i18n="footer.s2">Desain UI/UX</a></li>
+            <li><a href="../index.html#layanan" data-i18n="footer.s3">Web &amp; Aplikasi</a></li>
+            <li><a href="../index.html#layanan" data-i18n="footer.s4">Branding</a></li>
+            <li><a href="../index.html#layanan" data-i18n="footer.s5">Dukungan Teknis</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> CV. Awai Berkah Indonesia. <span data-i18n="footer.rights">Seluruh hak cipta dilindungi.</span></p>
+        <a class="footer-wa" href="../index.html#kontak" data-i18n="header.cta">Hubungi Kami</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/i18n.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+  <script src="case-i18n.js" defer></script>
+  <script>
+    document.addEventListener('awai:languagechange', function () {
+      document.title = document.documentElement.getAttribute('data-lang') === 'en'
+        ? 'Bimbel Khalifah Case Study - Awai Consulting'
+        : 'Studi Kasus Bimbel Khalifah - Awai Consulting';
+    });
+  </script>
+</body>
+</html>

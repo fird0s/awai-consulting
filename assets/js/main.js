@@ -3,6 +3,8 @@
 (function () {
   'use strict';
 
+  function init() {
+
   var $ = function (sel, ctx) { return (ctx || document).querySelector(sel); };
   var $$ = function (sel, ctx) { return Array.prototype.slice.call((ctx || document).querySelectorAll(sel)); };
   var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -518,61 +520,9 @@
     });
   }
 
-  /* ------------------------------------------------------- Dialog studi kasus */
-  var caseData = {
-    bimbel: 'assets/case-studies/bimbel-khalifah.pdf',
-    fba: 'assets/case-studies/forum-bangun-aceh.pdf'
-  };
-  var caseDialog = $('#caseDialog');
-  var caseFrame = $('#caseFrame');
-  var caseOpenTab = $('#caseOpenTab');
-  var caseTitle = $('#caseDialogTitle');
-  var caseTrigger = null;
-
-  function caseTitleFrom(trigger) {
-    if (!caseTitle || !trigger) return;
-    var card = trigger.closest('.case-card');
-    var heading = card ? card.querySelector('h3') : null;
-    caseTitle.textContent = heading ? heading.textContent : '';
-  }
-
-  $$('[data-case-open]').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      var file = caseData[btn.getAttribute('data-case-open')];
-      if (!file || !caseDialog || !caseFrame) return;
-      caseTrigger = btn;
-      caseTitleFrom(btn);
-      caseFrame.src = file;
-      if (caseOpenTab) caseOpenTab.href = file;
-      if (typeof caseDialog.showModal === 'function') {
-        caseDialog.showModal();
-        document.body.classList.add('modal-open');
-      }
-    });
-  });
-
-  var caseClose = $('#caseClose');
-  if (caseClose) {
-    caseClose.addEventListener('click', function () { caseDialog.close(); });
-  }
-  if (caseDialog) {
-    caseDialog.addEventListener('click', function (e) {
-      if (e.target === caseDialog) caseDialog.close();
-    });
-    caseDialog.addEventListener('close', function () {
-      if (caseFrame) caseFrame.src = 'about:blank';
-      document.body.classList.remove('modal-open');
-      if (caseTrigger) {
-        caseTrigger.focus();
-        caseTrigger = null;
-      }
-    });
-  }
-
   document.addEventListener('awai:languagechange', function () {
     refreshLabels();
     if (dialog && dialog.open && activeProject) renderProject(activeProject);
-    if (caseDialog && caseDialog.open && caseTrigger) caseTitleFrom(caseTrigger);
   });
 
   /* ---------------------------------------------------- Filter portofolio */
@@ -730,5 +680,13 @@
           loadCaptcha();
         });
     });
+  }
+
+  }
+
+  if (document.querySelector('[data-include]')) {
+    document.addEventListener('includes:ready', init, { once: true });
+  } else {
+    init();
   }
 })();

@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <title>Studi Kasus Forum Bangun Aceh - Awai Consulting</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="case.css">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      try {
+        var t = localStorage.getItem('awai-theme');
+        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        d.dataset.theme = t;
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body class="case-site">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="brandGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+        <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#14b8a6"/>
+      </linearGradient>
+    </defs>
+    <symbol id="mark" viewBox="0 0 40 40">
+      <rect width="40" height="40" rx="12" fill="url(#brandGrad)"/>
+      <path d="M11 29 20 11l9 18" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M14.5 23.5h11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></g></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"/></g></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></g></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m6 6 12 12M18 6 6 18"/></g></symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.4 3.8 5.4 3.8 9S14.5 18.6 12 21c-2.5-2.4-3.8-5.4-3.8-9S9.5 5.4 12 3Z"/></g></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html#beranda" aria-label="Awai Consulting">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <rect width="40" height="40" rx="12" fill="url(#brandGradHeader)"/>
+            <path d="M11 29 20 11l9 18" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14.5 23.5h11" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="brandGradHeader" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#14b8a6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Awai<span>Consulting</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="../index.html#layanan" data-i18n="nav.services">Layanan</a>
+        <a href="../index.html#proses" data-i18n="nav.process">Proses</a>
+        <a href="../index.html#portofolio" data-i18n="nav.portfolio">Portofolio</a>
+        <div class="nav-item">
+          <a href="../index.html#studi-kasus" data-i18n="nav.caseStudies">Studi Kasus</a>
+          <ul class="nav-submenu">
+            <li><a href="pondopos.html">Pondo POS</a></li>
+            <li><a href="bimbel-khalifah.html">Bimbel Khalifah</a></li>
+            <li><a href="forum-bangun-aceh.html">Forum Bangun Aceh</a></li>
+          </ul>
+        </div>
+        <a href="../index.html#tim" data-i18n="nav.team">Tim</a>
+        <a href="../index.html#testimoni" data-i18n="nav.testimonials">Testimoni</a>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../index.html#kontak" data-i18n="nav.contact">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch">
+          <svg aria-hidden="true"><use href="#icon-globe"/></svg>
+          <select id="langSelect" aria-label="Pilih bahasa" data-i18n-aria-label="lang.label">
+            <option value="id">ID</option>
+            <option value="en">EN</option>
+          </select>
+        </div>
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema terang/gelap">
+          <svg class="icon-moon" aria-hidden="true"><use href="#icon-moon"/></svg>
+          <svg class="icon-sun" aria-hidden="true"><use href="#icon-sun"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm header-cta" href="../index.html#kontak">
+          <span data-i18n="header.cta">Hubungi Kami</span>
+          <svg aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </a>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Buka menu navigasi">
+          <svg class="icon-menu" aria-hidden="true"><use href="#icon-menu"/></svg>
+          <svg class="icon-close" aria-hidden="true"><use href="#icon-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="case-document">
+
+  <!-- 01 - COVER -->
+  <section class="page cover">
+    <div class="cover-bg"></div>
+    <div class="cover-shot" aria-hidden="true"><img src="img/fba-odgj.png" alt=""></div>
+    <div class="cover-inner">
+      <header class="cover-top">
+        <svg viewBox="0 0 40 40" width="30" height="30"><use href="#mark"/></svg>
+        <span class="cover-tag">Studi Kasus</span>
+      </header>
+      <div class="cover-main">
+        <span class="eyebrow">Digital System</span>
+        <h1>FBAdisys <em>Forum Bangun Aceh</em></h1>
+        <p class="cover-client">Forum Bangun Aceh (FBA) adalah organisasi non-pemerintah (NGO) lokal berbadan hukum yayasan yang berbasis di Banda Aceh, didirikan pada tahun 2004 untuk merespons tsunami. FBA fokus pada pemberdayaan ekonomi masyarakat, pendidikan, dan penanggulangan bencana.</p>
+        <div class="cover-meta">
+          <div><span>Klien</span><strong>Yayasan Forum Bangun Aceh</strong></div>
+          <div><span>Layanan</span><strong>Web Development</strong></div>
+          <div><span>Lokasi</span><strong>Banda Aceh</strong></div>
+        </div>
+      </div>
+      <footer class="cover-foot">
+        <span>www.awaiconsulting.id</span>
+        <span>2026</span>
+      </footer>
+    </div>
+  </section>
+
+  <!-- 02 - LATAR BELAKANG -->
+  <section class="page page--compact">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">01 · Latar Belakang</span>
+    </header>
+    <div class="page-title">
+      <span class="eyebrow">Ringkasan Proyek</span>
+      <h2>Pelaporan lapangan yang dulu manual, kini satu platform.</h2>
+      <p>FBAdisys menyatukan data program kesehatan jiwa Forum Bangun Aceh - dari desa binaan hingga kerjasama lintas sektor - dalam satu sistem yang mobile-friendly.</p>
+    </div>
+    <div class="grid-2">
+      <article class="card">
+        <span class="card-num">01</span>
+        <h3>Latar Belakang</h3>
+        <p>Forum Bangun Aceh (FBA) menjalankan program kerja sama dengan beberapa lembaga, termasuk CBM dan Dinas Kesehatan Provinsi Aceh, untuk meningkatkan kualitas hidup penyandang disabilitas psikososial di Aceh. Program ini diimplementasikan di berbagai kabupaten seperti Aceh Besar, Pidie, Aceh Jaya, Aceh Barat, Aceh Utara, dan Aceh Tengah. Dalam pelaksanaannya, FBA menugaskan Community Organizer di setiap wilayah untuk melakukan monitoring dan pelaporan kegiatan di lapangan.</p>
+      </article>
+      <article class="card">
+        <span class="card-num">02</span>
+        <h3>Tantangan</h3>
+        <p>Proses pelaporan yang dilakukan Community Organizer masih menggunakan metode manual. Data yang dikumpulkan sering tidak sinkron, sulit diverifikasi, dan membutuhkan waktu lama untuk direkap oleh tim pusat. Keterbatasan sistem pelaporan juga menghambat manajemen dalam memperoleh informasi yang akurat dan tepat waktu untuk kebutuhan monitoring dan evaluasi program.</p>
+      </article>
+      <article class="card card-soft">
+        <span class="card-num">03</span>
+        <h3>Solusi</h3>
+        <p>Dikembangkan sistem aplikasi berbasis web yang mobile-friendly, sehingga mudah diakses Community Organizer (CO) di lapangan. Input laporan dilakukan langsung dan terintegrasi dalam satu platform digital. Data yang masuk diolah dan dianalisis secara otomatis melalui dashboard analitik, memudahkan manajemen memahami kondisi program secara menyeluruh.</p>
+      </article>
+      <article class="card card-soft">
+        <span class="card-num">04</span>
+        <h3>Hasil yang Dicapai</h3>
+        <p>Dengan implementasi sistem ini, manajer dan project coordinator dapat mengakses laporan kegiatan secara real-time tanpa menunggu rekap manual. Kecepatan dan akurasi data meningkat, monitoring aktivitas CO di setiap kabupaten lebih mudah, serta efisiensi operasional, transparansi data, dan efektivitas pengambilan keputusan ikut membaik.</p>
+      </article>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Forum Bangun Aceh</span><span>02 / 08</span></footer>
+  </section>
+
+  <!-- 03 - MASTER USERS -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Fitur 01</span>
+    </header>
+    <div class="feature-head">
+      <span class="eyebrow">Modul</span>
+      <h2>Master Users</h2>
+      <p class="lead">Menu Master Users dirancang untuk mengelola seluruh pengguna sistem melalui pendekatan Role-Based Access Control (RBAC). Setiap user diberikan hak akses berdasarkan peran dan wilayah kerja (kabupaten) yang telah ditentukan, sehingga akses terhadap data bersifat terkontrol, relevan, dan sesuai tanggung jawab masing-masing.</p>
+    </div>
+    <figure class="shot">
+      <div class="shot-bar"><i></i><i></i><i></i><span>Pengelolaan pengguna &amp; hak akses</span></div>
+      <img src="img/fba-users.png" alt="Halaman Master Users FBAdisys">
+    </figure>
+    <div class="feature-body">
+      <p>Pendekatan ini tidak hanya meningkatkan keamanan sistem melalui pembatasan akses data (data governance), tetapi juga mendukung efisiensi operasional dengan memastikan setiap pengguna bekerja fokus tanpa terganggu informasi yang tidak relevan. Sistem ini juga memungkinkan manajemen memantau aktivitas pengguna secara transparan, mendukung akuntabilitas dan pengelolaan organisasi yang lebih baik.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Forum Bangun Aceh</span><span>03 / 08</span></footer>
+  </section>
+
+  <!-- 04 - MONITORING ODGJ -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Fitur 02</span>
+    </header>
+    <div class="feature-head">
+      <span class="eyebrow">Modul</span>
+      <h2>Monitoring ODGJ</h2>
+      <p class="lead">Halaman Data Pasien ODGJ menyajikan informasi lengkap mengenai masyarakat dengan gangguan jiwa (ODGJ) di wilayah kerja FBA.</p>
+    </div>
+    <figure class="shot">
+      <div class="shot-bar"><i></i><i></i><i></i><span>Data pasien ODGJ</span></div>
+      <img src="img/fba-odgj.png" alt="Halaman monitoring ODGJ FBAdisys">
+    </figure>
+    <div class="feature-body">
+      <p>Sistem juga menyediakan kolom keterangan yang memuat informasi tambahan secara komprehensif, meliputi kondisi fisik, kesehatan, sosial, hingga aspek finansial pasien. Penyajian data yang terstruktur ini memungkinkan tim lapangan dan manajemen memahami kondisi pasien secara menyeluruh dan kontekstual.</p>
+      <p>Dengan sistem ini, proses pencatatan dan pemantauan pasien menjadi lebih akurat dan terintegrasi. Data yang terkumpul dapat digunakan sebagai dasar perencanaan intervensi, evaluasi program, serta pengambilan keputusan berbasis data untuk meningkatkan kualitas layanan dan dukungan terhadap penyandang disabilitas psikososial.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Forum Bangun Aceh</span><span>04 / 08</span></footer>
+  </section>
+
+  <!-- 05 - KERJASAMA ACCMH -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Fitur 03</span>
+    </header>
+    <div class="feature-head">
+      <span class="eyebrow">Modul</span>
+      <h2>Kerjasama Proyek Kesehatan Jiwa Komprehensif (ACCMH)</h2>
+      <p class="lead">Halaman Status Kerjasama Lintas Sektor berfungsi sebagai pusat data untuk memantau dan mengelola kolaborasi Forum Bangun Aceh dengan berbagai pemangku kepentingan, dari tingkat kabupaten hingga desa: identitas mitra, instansi atau jabatan, kontak, serta status koordinasi.</p>
+    </div>
+    <figure class="shot">
+      <div class="shot-bar"><i></i><i></i><i></i><span>Status kerjasama lintas sektor</span></div>
+      <img src="img/fba-kerjasama.png" alt="Halaman kerjasama ACCMH FBAdisys">
+    </figure>
+    <div class="feature-body">
+      <p>Setiap interaksi dan bentuk dukungan lintas sektor terdokumentasi terstruktur, termasuk kontribusi masing-masing pihak terhadap program. Tim dapat mengidentifikasi stakeholder yang aktif, potensial, maupun yang perlu ditingkatkan keterlibatannya. Monitoring kolaborasi pun berjalan real-time sehingga koordinasi antar pihak menguat dan keputusan berbasis data lebih mudah diambil.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Forum Bangun Aceh</span><span>05 / 08</span></footer>
+  </section>
+
+  <!-- 06 - KOMITMEN DESA BINAAN -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Fitur 04</span>
+    </header>
+    <div class="feature-head">
+      <span class="eyebrow">Modul</span>
+      <h2>Komitmen Desa Binaan</h2>
+      <p class="lead">Halaman Status Implementasi Komitmen Desa Binaan memantau perkembangan program di setiap desa secara terstruktur: wilayah administratif (kabupaten, kecamatan, desa), status implementasi program (DSSJ), jumlah kader jiwa, hingga nama kader dan tingkat pelatihan yang telah diterima.</p>
+    </div>
+    <figure class="shot">
+      <div class="shot-bar"><i></i><i></i><i></i><span>Status implementasi desa binaan</span></div>
+      <img src="img/fba-desa-binaan.png" alt="Halaman komitmen desa binaan FBAdisys">
+    </figure>
+    <div class="feature-body">
+      <p>Organisasi dapat melihat sejauh mana komitmen desa menjalankan program, termasuk mengidentifikasi desa yang sudah optimal maupun yang masih membutuhkan intervensi lanjutan. Informasi status kader dan progres pelatihan juga memberi gambaran kapasitas sumber daya manusia di masing-masing wilayah.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Forum Bangun Aceh</span><span>06 / 08</span></footer>
+  </section>
+
+  <!-- 07 - PETUNJUK PENGGUNA -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Fitur 05</span>
+    </header>
+    <div class="feature-head">
+      <span class="eyebrow">Modul</span>
+      <h2>Petunjuk Pengguna</h2>
+      <p class="lead">Menu Petunjuk Penggunaan menyediakan panduan lengkap bagi pengguna untuk memahami dan mengoperasikan aplikasi FBAdisys secara efektif - dari pengenalan fitur, alur penggunaan, hingga langkah teknis menjalankan setiap fungsi aplikasi.</p>
+    </div>
+    <figure class="shot">
+      <div class="shot-bar"><i></i><i></i><i></i><span>Dokumentasi aplikasi</span></div>
+      <img src="img/fba-petunjuk.png" alt="Halaman petunjuk penggunaan FBAdisys">
+    </figure>
+    <div class="feature-body">
+      <p>Dengan user manual ini, pengguna di tingkat lapangan maupun manajemen dapat mempelajari sistem secara mandiri tanpa ketergantungan penuh pada tim teknis. Hal ini mempercepat proses adaptasi (user onboarding) serta meminimalisir kesalahan penggunaan. Menu ini juga menjadi bagian penting dari strategi implementasi berkelanjutan karena memastikan transfer knowledge berjalan dengan baik.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Forum Bangun Aceh</span><span>07 / 08</span></footer>
+  </section>
+
+  <!-- 08 - PENUTUP -->
+  <section class="page">
+    <header class="page-head">
+      <span class="mini-brand"><svg viewBox="0 0 40 40"><use href="#mark"/></svg></span>
+      <span class="page-chip">Penutup</span>
+    </header>
+    <div class="closing-body">
+      <span class="eyebrow">Dampak</span>
+      <h2>Teknologi untuk perubahan yang berkelanjutan.</h2>
+      <p>Melalui pengembangan sistem FBAdisys, Awai Consulting tidak hanya menghadirkan solusi digital, tetapi juga membantu organisasi dalam meningkatkan efisiensi operasional, transparansi data, dan kualitas pengambilan keputusan. Pendekatan yang dilakukan secara end-to-end memastikan bahwa setiap solusi yang dibangun benar-benar menjawab kebutuhan di lapangan dan memberikan dampak nyata bagi keberhasilan program.</p>
+      <p>Studi kasus ini menjadi bukti komitmen kami dalam memanfaatkan teknologi sebagai alat untuk menciptakan perubahan yang berkelanjutan, khususnya dalam mendukung pembangunan sosial dan peningkatan kualitas hidup masyarakat.</p>
+    </div>
+    <div class="cta">
+      <h3>Mari diskusikan kebutuhan bisnis Anda.</h3>
+      <p>Kunjungi <strong>www.awaiconsulting.id</strong> atau hubungi kami lewat formulir kontak di website untuk informasi lebih lanjut.</p>
+    </div>
+    <footer class="page-foot"><span>Studi Kasus · Forum Bangun Aceh</span><span>08 / 08</span></footer>
+  </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="../index.html#beranda" aria-label="Awai Consulting">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <rect width="40" height="40" rx="12" fill="url(#brandGradFooter)"/>
+                <path d="M11 29 20 11l9 18" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M14.5 23.5h11" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+                <defs>
+                  <linearGradient id="brandGradFooter" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#14b8a6"/>
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+            <span class="brand-text">Awai<span>Consulting</span></span>
+          </a>
+          <p class="footer-blurb" data-i18n="footer.blurb">Konsultan teknologi yang membantu bisnis dan organisasi bertumbuh melalui solusi digital yang terukur.</p>
+        </div>
+        <nav class="footer-col" aria-label="Navigasi footer">
+          <h3 data-i18n="footer.nav">Navigasi</h3>
+          <ul>
+            <li><a href="../index.html#layanan" data-i18n="nav.services">Layanan</a></li>
+            <li><a href="../index.html#proses" data-i18n="nav.process">Proses</a></li>
+            <li><a href="../index.html#portofolio" data-i18n="nav.portfolio">Portofolio</a></li>
+            <li><a href="../index.html#tim" data-i18n="nav.team">Tim</a></li>
+            <li><a href="../index.html#faq">FAQ</a></li>
+          </ul>
+        </nav>
+        <div class="footer-col">
+          <h3 data-i18n="footer.servicesTitle">Layanan</h3>
+          <ul>
+            <li><a href="../index.html#layanan" data-i18n="footer.s1">Strategi &amp; Konsultasi</a></li>
+            <li><a href="../index.html#layanan" data-i18n="footer.s2">Desain UI/UX</a></li>
+            <li><a href="../index.html#layanan" data-i18n="footer.s3">Web &amp; Aplikasi</a></li>
+            <li><a href="../index.html#layanan" data-i18n="footer.s4">Branding</a></li>
+            <li><a href="../index.html#layanan" data-i18n="footer.s5">Dukungan Teknis</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> CV. Awai Berkah Indonesia. <span data-i18n="footer.rights">Seluruh hak cipta dilindungi.</span></p>
+        <a class="footer-wa" href="../index.html#kontak" data-i18n="header.cta">Hubungi Kami</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../assets/js/i18n.js" defer></script>
+  <script src="../assets/js/main.js" defer></script>
+  <script src="case-i18n.js" defer></script>
+  <script>
+    document.addEventListener('awai:languagechange', function () {
+      document.title = document.documentElement.getAttribute('data-lang') === 'en'
+        ? 'Forum Bangun Aceh Case Study - Awai Consulting'
+        : 'Studi Kasus Forum Bangun Aceh - Awai Consulting';
+    });
+  </script>
+</body>
+</html>

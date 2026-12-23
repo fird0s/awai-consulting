@@ -21,6 +21,7 @@ awai-consulting/
 ├── 404.html              # Halaman error (pakai path absolut, untuk root domain)
 ├── robots.txt
 ├── sitemap.xml
+├── studi-kasus/          # Versi HTML studi kasus (+ sumber desain PDF)
 ├── README.md
 └── assets/
     ├── case-studies/    # PDF studi kasus (Bimbel Khalifah, Forum Bangun Aceh)

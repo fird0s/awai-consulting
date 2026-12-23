@@ -54,58 +54,7 @@
     <symbol id="icon-globe" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c2.5 2.4 3.8 5.4 3.8 9S14.5 18.6 12 21c-2.5-2.4-3.8-5.4-3.8-9S9.5 5.4 12 3Z"/></g></symbol>
   </svg>
 
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a class="brand" href="#beranda" aria-label="Awai Consulting">
-        <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 40 40" fill="none">
-            <rect width="40" height="40" rx="12" fill="url(#brandGrad)"/>
-            <path d="M11 29 20 11l9 18" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M14.5 23.5h11" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
-            <defs>
-              <linearGradient id="brandGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
-                <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#14b8a6"/>
-              </linearGradient>
-            </defs>
-          </svg>
-        </span>
-        <span class="brand-text">Awai<span>Consulting</span></span>
-      </a>
-
-      <nav class="nav" id="nav" aria-label="Navigasi utama">
-        <a href="#layanan" data-i18n="nav.services">Layanan</a>
-        <a href="#proses" data-i18n="nav.process">Proses</a>
-        <a href="#portofolio" data-i18n="nav.portfolio">Portofolio</a>
-        <a href="#studi-kasus" data-i18n="nav.caseStudies">Studi Kasus</a>
-        <a href="#tim" data-i18n="nav.team">Tim</a>
-        <a href="#testimoni" data-i18n="nav.testimonials">Testimoni</a>
-        <a href="#faq">FAQ</a>
-        <a href="#kontak" data-i18n="nav.contact">Kontak</a>
-      </nav>
-
-      <div class="header-actions">
-        <div class="lang-switch">
-          <svg aria-hidden="true"><use href="#icon-globe"/></svg>
-          <select id="langSelect" aria-label="Pilih bahasa" data-i18n-aria-label="lang.label">
-            <option value="id">ID</option>
-            <option value="en">EN</option>
-          </select>
-        </div>
-        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema terang/gelap">
-          <svg class="icon-moon" aria-hidden="true"><use href="#icon-moon"/></svg>
-          <svg class="icon-sun" aria-hidden="true"><use href="#icon-sun"/></svg>
-        </button>
-        <a class="btn btn-primary btn-sm header-cta" href="#kontak">
-          <span data-i18n="header.cta">Hubungi Kami</span>
-          <svg aria-hidden="true"><use href="#icon-arrow"/></svg>
-        </a>
-        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Buka menu navigasi">
-          <svg class="icon-menu" aria-hidden="true"><use href="#icon-menu"/></svg>
-          <svg class="icon-close" aria-hidden="true"><use href="#icon-close"/></svg>
-        </button>
-      </div>
-    </div>
-  </header>
+  <div data-include="header" data-base=""></div>
 
   <main id="main">
     <!-- HERO -->
@@ -527,35 +476,49 @@
         <header class="section-head" data-reveal>
           <p class="eyebrow" data-i18n="caseStudies.eyebrow">Studi Kasus</p>
           <h2 id="studi-kasus-title" data-i18n="caseStudies.title">Lebih dekat dengan hasil kerja kami.</h2>
-          <p data-i18n="caseStudies.lead">Dua studi kasus dari proyek yang kami kerjakan, ditampilkan dalam dokumen PDF aslinya.</p>
+          <p data-i18n="caseStudies.lead">Tiga studi kasus dari proyek yang kami kerjakan, dikemas agar nyaman dibaca langsung di browser.</p>
         </header>
 
         <div class="case-grid stagger">
           <article class="case-card" data-reveal>
             <div class="case-visual" aria-hidden="true">
+              <img class="case-shot" src="studi-kasus/img/bimbel-statistik.png" alt="" loading="lazy">
               <span class="case-index">01</span>
-              <span class="case-badge">PDF</span>
-              <div class="case-doc"><span></span><span></span><span></span><span class="short"></span><span></span><span class="short"></span></div>
+              <span class="case-badge">HTML</span>
             </div>
             <div class="case-body">
               <p class="case-kicker">Bimbel Khalifah</p>
               <h3 data-i18n="caseStudies.c1.title">Studi Kasus Bimbel Khalifah</h3>
-              <p data-i18n="caseStudies.c1.desc">Bagaimana sistem digital membantu Bimbel Khalifah mengelola siswa dan keuangan. Dokumen lengkap tersedia dalam format PDF.</p>
-              <button class="btn btn-ghost" type="button" data-case-open="bimbel"><span data-i18n="caseStudies.read">Baca Studi Kasus</span> <svg aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+              <p data-i18n="caseStudies.c1.desc">Bagaimana sistem digital membantu Bimbel Khalifah mengelola siswa dan keuangan. Baca studi kasus lengkapnya.</p>
+              <a class="btn btn-ghost" href="studi-kasus/bimbel-khalifah.html" target="_blank" rel="noopener"><span data-i18n="caseStudies.read">Baca Studi Kasus</span> <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
             </div>
           </article>
 
           <article class="case-card" data-reveal>
             <div class="case-visual" aria-hidden="true">
+              <img class="case-shot" src="studi-kasus/img/fba-odgj.png" alt="" loading="lazy">
               <span class="case-index">02</span>
-              <span class="case-badge">PDF</span>
-              <div class="case-doc"><span></span><span></span><span></span><span class="short"></span><span></span><span class="short"></span></div>
+              <span class="case-badge">HTML</span>
             </div>
             <div class="case-body">
               <p class="case-kicker">Yayasan Forum Bangun Aceh</p>
               <h3 data-i18n="caseStudies.c2.title">Studi Kasus Forum Bangun Aceh</h3>
-              <p data-i18n="caseStudies.c2.desc">Proyek transformasi digital untuk Yayasan Forum Bangun Aceh. Dokumen lengkap tersedia dalam format PDF.</p>
-              <button class="btn btn-ghost" type="button" data-case-open="fba"><span data-i18n="caseStudies.read">Baca Studi Kasus</span> <svg aria-hidden="true"><use href="#icon-arrow"/></svg></button>
+              <p data-i18n="caseStudies.c2.desc">Proyek transformasi digital untuk Yayasan Forum Bangun Aceh. Baca studi kasus lengkapnya.</p>
+              <a class="btn btn-ghost" href="studi-kasus/forum-bangun-aceh.html" target="_blank" rel="noopener"><span data-i18n="caseStudies.read">Baca Studi Kasus</span> <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
+            </div>
+          </article>
+
+          <article class="case-card" data-reveal>
+            <div class="case-visual" aria-hidden="true">
+              <img class="case-shot" src="assets/images/portfolio/pondopos/1.jpg" alt="" loading="lazy">
+              <span class="case-index">03</span>
+              <span class="case-badge">HTML</span>
+            </div>
+            <div class="case-body">
+              <p class="case-kicker">Pondo Market</p>
+              <h3 data-i18n="caseStudies.c3.title">Studi Kasus Pondo POS</h3>
+              <p data-i18n="caseStudies.c3.desc">Aplikasi kasir dan manajemen toko dalam satu dashboard. Baca studi kasus lengkapnya.</p>
+              <a class="btn btn-ghost" href="studi-kasus/pondopos.html" target="_blank" rel="noopener"><span data-i18n="caseStudies.read">Baca Studi Kasus</span> <svg aria-hidden="true"><use href="#icon-arrow"/></svg></a>
             </div>
           </article>
         </div>
@@ -759,54 +722,7 @@
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a class="brand" href="#beranda" aria-label="Awai Consulting">
-            <span class="brand-mark" aria-hidden="true">
-              <svg viewBox="0 0 40 40" fill="none">
-                <rect width="40" height="40" rx="12" fill="url(#brandGradFooter)"/>
-                <path d="M11 29 20 11l9 18" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-                <path d="M14.5 23.5h11" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
-                <defs>
-                  <linearGradient id="brandGradFooter" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
-                    <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#14b8a6"/>
-                  </linearGradient>
-                </defs>
-              </svg>
-            </span>
-            <span class="brand-text">Awai<span>Consulting</span></span>
-          </a>
-          <p class="footer-blurb" data-i18n="footer.blurb">Konsultan teknologi yang membantu bisnis dan organisasi bertumbuh melalui solusi digital yang terukur.</p>
-        </div>
-        <nav class="footer-col" aria-label="Navigasi footer">
-          <h3 data-i18n="footer.nav">Navigasi</h3>
-          <ul>
-            <li><a href="#layanan" data-i18n="nav.services">Layanan</a></li>
-            <li><a href="#proses" data-i18n="nav.process">Proses</a></li>
-            <li><a href="#portofolio" data-i18n="nav.portfolio">Portofolio</a></li>
-            <li><a href="#tim" data-i18n="nav.team">Tim</a></li>
-            <li><a href="#faq">FAQ</a></li>
-          </ul>
-        </nav>
-        <div class="footer-col">
-          <h3 data-i18n="footer.servicesTitle">Layanan</h3>
-          <ul>
-            <li><a href="#layanan" data-i18n="footer.s1">Strategi &amp; Konsultasi</a></li>
-            <li><a href="#layanan" data-i18n="footer.s2">Desain UI/UX</a></li>
-            <li><a href="#layanan" data-i18n="footer.s3">Web &amp; Aplikasi</a></li>
-            <li><a href="#layanan" data-i18n="footer.s4">Branding</a></li>
-            <li><a href="#layanan" data-i18n="footer.s5">Dukungan Teknis</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; <span id="year">2026</span> CV. Awai Berkah Indonesia. <span data-i18n="footer.rights">Seluruh hak cipta dilindungi.</span></p>
-        <a class="footer-wa" href="#kontak" data-i18n="header.cta">Hubungi Kami</a>
-      </div>
-    </div>
-  </footer>
+  <div data-include="footer" data-base=""></div>
 
   <button class="to-top" id="toTop" type="button" aria-label="Kembali ke atas" data-i18n-aria-label="toTop">
     <svg aria-hidden="true"><use href="#icon-arrow-up"/></svg>
@@ -844,7 +760,8 @@
     <p class="case-dialog-note" data-i18n="caseStudies.note">Jika PDF tidak muncul, buka di tab baru.</p>
   </dialog>
 
-  <script src="assets/js/i18n.js?v=20261219" defer></script>
-  <script src="assets/js/main.js?v=20261219" defer></script>
+  <script src="assets/js/i18n.js?v=20261223" defer></script>
+  <script src="assets/js/include.js?v=20261223" defer></script>
+  <script src="assets/js/main.js?v=20261223" defer></script>
 </body>
 </html>

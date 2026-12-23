@@ -161,12 +161,15 @@
     /* Studi kasus */
     'caseStudies.eyebrow': 'Case Studies',
     'caseStudies.title': 'A closer look at the work.',
-    'caseStudies.lead': 'Two case studies from our projects, presented in their original PDF documents.',
+    'caseStudies.lead': 'Three case studies from our projects, designed to be read comfortably in your browser.',
     'caseStudies.c1.title': 'Bimbel Khalifah Case Study',
-    'caseStudies.c1.desc': 'How a digital system helped Bimbel Khalifah manage students and finances. The full document is available as a PDF.',
+    'caseStudies.c1.desc': 'How a digital system helped Bimbel Khalifah manage students and finances. Read the full case study.',
     'caseStudies.c2.title': 'Forum Bangun Aceh Case Study',
-    'caseStudies.c2.desc': 'A digital transformation project for Yayasan Forum Bangun Aceh. The full document is available as a PDF.',
+    'caseStudies.c2.desc': 'A digital transformation project for Yayasan Forum Bangun Aceh. Read the full case study.',
+    'caseStudies.c3.title': 'Pondo POS Case Study',
+    'caseStudies.c3.desc': 'Point-of-sale and store management in one dashboard. Read the full case study.',
     'caseStudies.read': 'Read Case Study',
+    'caseStudies.web': 'Web version',
     'caseStudies.openTab': 'Open PDF in a new tab',
     'caseStudies.close': 'Close case study',
     'caseStudies.note': "If the PDF doesn't appear, open it in a new tab.",
@@ -355,6 +358,11 @@
   if (select) {
     select.addEventListener('change', function () { apply(select.value, true); });
   }
+
+  /* Header/footer dimuat lewat include: terapkan ulang setelah tersedia. */
+  document.addEventListener('includes:ready', function () {
+    apply(getLang(), false);
+  });
 
   window.AwaiI18n = { apply: apply, t: t, getLang: getLang };
 })();

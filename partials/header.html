@@ -1,0 +1,59 @@
+<header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="{{base}}#beranda" aria-label="Awai Consulting">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <rect width="40" height="40" rx="12" fill="url(#brandGrad)"/>
+            <path d="M11 29 20 11l9 18" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M14.5 23.5h11" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="brandGrad" x1="4" y1="4" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0ea5e9"/><stop offset="1" stop-color="#14b8a6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <span class="brand-text">Awai<span>Consulting</span></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigasi utama">
+        <a href="{{base}}#layanan" data-i18n="nav.services">Layanan</a>
+        <a href="{{base}}#proses" data-i18n="nav.process">Proses</a>
+        <a href="{{base}}#portofolio" data-i18n="nav.portfolio">Portofolio</a>
+        <div class="nav-item">
+          <a href="{{base}}#studi-kasus" data-i18n="nav.caseStudies">Studi Kasus</a>
+          <ul class="nav-submenu">
+            <li><a href="{{base}}studi-kasus/pondopos.html">Pondo POS</a></li>
+            <li><a href="{{base}}studi-kasus/bimbel-khalifah.html">Bimbel Khalifah</a></li>
+            <li><a href="{{base}}studi-kasus/forum-bangun-aceh.html">Forum Bangun Aceh</a></li>
+          </ul>
+        </div>
+        <a href="{{base}}#tim" data-i18n="nav.team">Tim</a>
+        <a href="{{base}}#testimoni" data-i18n="nav.testimonials">Testimoni</a>
+        <a href="{{base}}#faq">FAQ</a>
+        <a href="{{base}}#kontak" data-i18n="nav.contact">Kontak</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch">
+          <svg aria-hidden="true"><use href="#icon-globe"/></svg>
+          <select id="langSelect" aria-label="Pilih bahasa" data-i18n-aria-label="lang.label">
+            <option value="id">ID</option>
+            <option value="en">EN</option>
+          </select>
+        </div>
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema terang/gelap">
+          <svg class="icon-moon" aria-hidden="true"><use href="#icon-moon"/></svg>
+          <svg class="icon-sun" aria-hidden="true"><use href="#icon-sun"/></svg>
+        </button>
+        <a class="btn btn-primary btn-sm header-cta" href="{{base}}#kontak">
+          <span data-i18n="header.cta">Hubungi Kami</span>
+          <svg aria-hidden="true"><use href="#icon-arrow"/></svg>
+        </a>
+        <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Buka menu navigasi">
+          <svg class="icon-menu" aria-hidden="true"><use href="#icon-menu"/></svg>
+          <svg class="icon-close" aria-hidden="true"><use href="#icon-close"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
