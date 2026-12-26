@@ -354,10 +354,12 @@
   var initial = stored === 'en' || stored === 'id' ? stored : detectLang();
   apply(initial, false);
 
-  var select = document.getElementById('langSelect');
-  if (select) {
-    select.addEventListener('change', function () { apply(select.value, true); });
-  }
+  /* Listener dipasang di document (event delegation) supaya tetap bekerja
+     walaupun header #langSelect baru dimuat belakangan lewat include. */
+  document.addEventListener('change', function (e) {
+    var target = e.target;
+    if (target && target.id === 'langSelect') apply(target.value, true);
+  });
 
   /* Header/footer dimuat lewat include: terapkan ulang setelah tersedia. */
   document.addEventListener('includes:ready', function () {
