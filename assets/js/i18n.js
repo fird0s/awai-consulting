@@ -33,7 +33,7 @@
     'hero.eyebrow': 'Technology Consultant · Aceh, Indonesia',
     'hero.titleA': 'Digital transformation that is',
     'hero.titleB': 'impactful',
-    'hero.lead': 'We help businesses and organizations design, build, and maintain digital solutions that improve efficiency and drive growth.',
+    'hero.lead': 'Awai Consulting (CV. Awai Berkah Indonesia) is a technology consultancy based in Aceh, Indonesia, helping SMEs, startups, educational institutions, and organizations design, build, and maintain websites, applications, and digital systems.',
     'hero.cta1': 'Start a Project',
     'hero.cta2': 'View Portfolio',
     'hero.stat1': 'Digital projects',
@@ -54,7 +54,7 @@
     /* Layanan */
     'services.eyebrow': 'Services',
     'services.title': 'From idea to a system that works.',
-    'services.lead': 'Six ways we help: from setting direction and designing experiences to keeping systems healthy after launch.',
+    'services.lead': 'From setting direction and designing experiences to keeping systems healthy after launch.',
     'services.s1.title': 'Digital Strategy & Consulting',
     'services.s1.desc': 'Mapping needs, building roadmaps, and choosing the right technology before a single line of code is written.',
     'services.s1.t1': 'Roadmap',
@@ -189,10 +189,10 @@
     'testimonials.r3': 'Director, Cut Meutia Hospital',
 
     /* FAQ */
-    'faq.title': 'Frequently asked questions.',
+    'faq.title': 'Frequently asked questions about Awai Consulting.',
     'faq.lead': 'Can not find your answer? Send us a message using the contact form.',
     'faq.q1': 'What services does Awai Consulting provide?',
-    'faq.a1': 'We provide technology consulting and development: digital strategy, system and UI/UX design, web and application development, branding, through to implementation and technical support for businesses and organizations.',
+    'faq.a1': 'We provide technology consulting and creative services: digital strategy consulting, system and UI/UX design, web and application development, branding and packaging design, through to implementation and technical support for businesses and organizations.',
     'faq.q2': 'Does Awai Consulting only work with large companies?',
     'faq.a2': 'No. We work with small businesses, startups, schools, hospitals, and government agencies. Every solution is shaped around each client’s needs and scale.',
     'faq.q3': 'How does working with Awai Consulting start?',
@@ -201,6 +201,8 @@
     'faq.a4': 'Every project is different. After the discovery session, we define a clear scope and timeline before development starts. For larger systems, we deliver in stages so results can be used sooner.',
     'faq.q5': 'Is support available after the project is finished?',
     'faq.a5': 'Yes. We provide system support and maintenance: updates, technical fixes, and further development as your business needs evolve.',
+    'faq.q6': 'How much does it cost to build a website or application with Awai Consulting?',
+    'faq.a6': 'Project cost depends on scope, number of features, integrations, and design complexity, so there is no single fixed price for every need. After a needs discussion, we prepare the scope, timeline estimate, and cost breakdown in writing before work begins. To get a cost estimate for your project, send your project details through the contact form on this page.',
 
     /* Kontak */
     'contact.eyebrow': 'Contact',
@@ -324,7 +326,8 @@
     /* Judul & deskripsi halaman */
     document.title = lang === 'en' && EN['meta.title'] ? EN['meta.title'] : originalTitle;
     if (metaDesc) {
-      metaDesc.setAttribute('content', lang === 'en' && EN['meta.description'] ? EN['meta.description'] : originalDesc);
+      var enMetaDesc = metaDesc.getAttribute('data-en') || EN['meta.description'];
+      metaDesc.setAttribute('content', lang === 'en' && enMetaDesc ? enMetaDesc : originalDesc);
     }
 
     var select = document.getElementById('langSelect');

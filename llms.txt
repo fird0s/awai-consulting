@@ -1,0 +1,19 @@
+# Awai Consulting (CV. Awai Berkah Indonesia)
+
+> Awai Consulting (nama legal: CV. Awai Berkah Indonesia) adalah konsultan teknologi dan transformasi digital yang berbasis di Aceh, Indonesia, dan berdiri sejak 2017. Kami melayani UMKM, startup, institusi pendidikan, rumah sakit, dan instansi pemerintah melalui enam layanan utama: Strategi & Konsultasi Digital, Desain UI/UX, Pengembangan Web & Aplikasi, Branding & Identitas, Desain Kemasan, dan Dukungan Teknis. Situs tersedia dalam Bahasa Indonesia (default) dan Inggris (pemilih bahasa ID/EN di header halaman).
+
+> English summary: Awai Consulting (legal name: CV. Awai Berkah Indonesia) is a technology and digital transformation consultancy founded in 2017 and based in Aceh, Indonesia. It serves SMEs, startups, educational institutions, hospitals, and government agencies with six core services: Digital Strategy & Consulting, UI/UX Design, Web & Application Development, Branding & Identity, Packaging Design, and Technical Support.
+
+## Layanan (Services)
+- [Layanan Awai Consulting](https://awaiconsulting.id/#layanan): Daftar lengkap 6 layanan inti beserta cakupannya.
+
+## Studi Kasus (Case Studies)
+- [Studi Kasus Bimbel Khalifah](https://awaiconsulting.id/studi-kasus/bimbel-khalifah.html): Sistem informasi pendaftaran siswa, administrasi, dan laporan piutang terpadu untuk Bimbel Khalifah di Banda Aceh.
+- [Studi Kasus Forum Bangun Aceh](https://awaiconsulting.id/studi-kasus/forum-bangun-aceh.html): Sistem FBAdisys untuk pelaporan lapangan, monitoring ODGJ, proyek kesehatan jiwa (ACCMH), dan manajemen pengguna bagi Yayasan Forum Bangun Aceh.
+- [Studi Kasus Pondo POS](https://awaiconsulting.id/studi-kasus/pondopos.html): Aplikasi kasir dan manajemen toko berbasis web untuk Pondo Market (penjualan, stok, member, pemasok, akuntansi).
+
+## Proses, Tim, FAQ & Kontak
+- [Proses Kerja Sama](https://awaiconsulting.id/#proses): Empat tahap pengerjaan (Ide & Konsep Solusi, Desain & Antarmuka Sistem, Pengembangan Sistem, Dukungan Teknis).
+- [Tim](https://awaiconsulting.id/#tim): Profil tim inti Awai Consulting.
+- [Pertanyaan Umum (FAQ)](https://awaiconsulting.id/#faq): Jawaban mengenai layanan, segmen klien, proses kerja sama, estimasi waktu, dukungan pasca-proyek, dan model perhitungan biaya proyek.
+- [Kontak](https://awaiconsulting.id/#kontak): Formulir konsultasi kebutuhan proyek; lokasi Aceh, Indonesia.
