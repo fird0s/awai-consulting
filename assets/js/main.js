@@ -114,10 +114,12 @@
   var sections = $$('main section[id]');
   var navLinks = $$('#nav a');
   if (sections.length && navLinks.length) {
+    var headerH = parseFloat(getComputedStyle(root).getPropertyValue('--header-h')) || 76;
+    var spyOffset = headerH + 180; /* selaras dengan scroll-padding + scroll-margin section */
     var updateSpy = function () {
       var current = '';
       sections.forEach(function (s) {
-        if (s.getBoundingClientRect().top <= 130) current = s.id;
+        if (s.getBoundingClientRect().top <= spyOffset) current = s.id;
       });
       navLinks.forEach(function (link) {
         link.classList.toggle('is-active', link.getAttribute('href') === '#' + current);
