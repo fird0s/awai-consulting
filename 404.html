@@ -16,7 +16,7 @@
       d.classList.add('js');
       try {
         var t = localStorage.getItem('awai-theme');
-        if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        if (t !== 'dark' && t !== 'light') t = 'light';
         d.dataset.theme = t;
       } catch (e) {}
     })();

@@ -25,8 +25,6 @@
   var themeBtn = $('#themeToggle');
   var navToggle = $('#navToggle');
   var nav = $('#nav');
-  var storedTheme = null;
-  try { storedTheme = localStorage.getItem('awai-theme'); } catch (e) {}
 
   function refreshLabels() {
     if (themeBtn) {
@@ -48,16 +46,11 @@
       try { localStorage.setItem('awai-theme', theme); } catch (e) {}
     }
   }
-  applyTheme(root.dataset.theme || 'light', false);
+  /* Default terang untuk pengunjung pertama; pilihan manual tetap dipakai sampai diganti. */
+  applyTheme(root.dataset.theme === 'dark' ? 'dark' : 'light', false);
   if (themeBtn) {
     themeBtn.addEventListener('click', function () {
       applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark', true);
-    });
-  }
-  var colorScheme = window.matchMedia('(prefers-color-scheme: dark)');
-  if (colorScheme.addEventListener) {
-    colorScheme.addEventListener('change', function (e) {
-      if (!storedTheme) applyTheme(e.matches ? 'dark' : 'light', false);
     });
   }
 
